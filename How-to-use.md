@@ -4,6 +4,7 @@ Welcome to the medkit wiki!
 ### Générer un Model à partir d'une table existante, dans le respect des normes laravel
 ```
 php artisan medkit:model NomClasse --fromTable
+php artisan medkit:model NomClasse --fromTable --tableName NomTable
 ```
 
 
